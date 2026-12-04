@@ -4,6 +4,7 @@
 [![Java](https://img.shields.io/badge/Java-8%2B-orange.svg)](https://www.oracle.com/java/technologies/javase/javase8-archive-downloads.html)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-2.7.x-green.svg)](https://spring.io/projects/spring-boot)
 [![Vue](https://img.shields.io/badge/Vue-3-brightgreen.svg)](https://vuejs.org/)
+[![M8ven Score](https://m8ven.ai/badge/mcp/520zym-mockhub-sfyhn9?v=c29e8b5b89a328db34c4f16d73624edb)](https://m8ven.ai/mcp/520zym-mockhub-sfyhn9?s=readme)
 
 内网接口模拟服务，支持 REST 和 SOAP 接口 Mock，提供现代化 Web 管理界面。
 
